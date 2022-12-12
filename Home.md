@@ -1,3 +1,5 @@
+<img src="https://github.com/GilangBayuG/FP-AIS-Kelompok-9/blob/main/image/logo-its-biru-transparan.png" width="200">
+
 ### Tugas Final Project
 
 ### Mata Kuliah Arsitektur dan Integrasi Sistem - B
