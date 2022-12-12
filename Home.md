@@ -2,7 +2,7 @@
 
 ### Mata Kuliah Arsitektur dan Integrasi Sistem - B
 
-# KAI Access dan Jenius
+# GoSend dan GoPay
 
 #### Kelompok 3 dan Kelompok 8:
 
