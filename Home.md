@@ -6,7 +6,7 @@
 
 # GoSend dan GoPay
 
-#### Kelompok 3 dan Kelompok 8:
+#### Kelompok 1 dan Kelompok 9:
 
 * Kelompok 1 - 05311840000042 - I Komang Aditya M. <br>
 * Kelompok 1 - 05311840000033 - Made Krisnanda Utama <br>
