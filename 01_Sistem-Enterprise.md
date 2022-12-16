@@ -1,5 +1,5 @@
 # GoSend
-![logo GoSend](https://github.com/GilangBayuG/FP-AIS-Kelompok-9/blob/main/image/gosend.png)
+![logo GoSend](https://github.com/GilangBayuG/FP-AIS-Kelompok-9/blob/main/image/logogosend.png)
 
 GoSend adalah layanan pengiriman Barang yang diselenggarakan oleh PT Paket Anak Bangsa sebagai salah satu afiliasi Kami, yang disediakan oleh Mitra dengan menggunakan kendaraan bermotor roda dua untuk mengantar Barang dari lokasi penjemputan pengirim Barang ke lokasi tujuan penerima Barang yang ditentukan Pengguna. GoSend adalah sebuah solusi pengiriman paket berskala kecil yang berkomitmen untuk mengantarkan barang atau dokumen Anda dengan lebih mudah dan cepat.
 
