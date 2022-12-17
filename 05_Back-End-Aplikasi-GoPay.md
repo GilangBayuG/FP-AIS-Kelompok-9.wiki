@@ -12,20 +12,17 @@ Body Request : username, email, password<br>
 Contoh payload: 
 ```json
 {
-    "msg": "User Created !",
-    "status": 200
+    "username":"Gilang",
+    "email":"gilangganteng@gmail.com",
+    "password":"gilang123"
 }
 ```
 
 Respon :
 ```json
 {
-    "id": 2,
-    "username": "Gilang",
-    "email": "gilangganteng@gmail.com",
-    "password": "gilang123",
-    "updatedAt": "2022-12-12T09:33:46.140Z",
-    "createdAt": "2022-12-12T09:33:46.140Z"
+    "msg": "User Created !",
+    "status": 200
 }
 ```
 
