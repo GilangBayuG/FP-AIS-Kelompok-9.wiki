@@ -8,14 +8,12 @@
 
 Endpoint : `POST {{Gopay}}/api/auth/register` <br>
 Body Request : username, email, password<br>
-Authorization : -
 
 Contoh payload: 
 ```json
 {
-    "username":"Gilang",
-    "email":"gilangganteng@gmail.com",
-    "password":"gilang123"
+    "msg": "User Created !",
+    "status": 200
 }
 ```
 
@@ -35,7 +33,6 @@ Respon :
 
 Endpoint : `POST {{GoPay}}api/auth/login` <br>
 Body Request : email, password <br>
-Authorization : -
 
 Contoh payload :
 ```json
@@ -55,37 +52,40 @@ Respon :
 
 # Top-Up
 
-Endpoint : `POST {{GoPay}}/api/auth/`
-<br>
-Body Request : ""
-<br>
-Authorization : -
+Endpoint : `POST {{GoPay}}/api/auth/topup<br>
+Body Request : email, jumlah<br>
 
 Contoh payload:
 ```json 
-
+{
+    "email":"gilangganteng@gmail.com",
+    "jumlah":"100000"
+}
 ```
 
 Respon: 
 ```json
-
+{
+    "message": "Top-up Success!"
+}
 ```
 
 # Payment
-Endpoint : `POST {{GoPay}}/api/auth/
-<br>
-Body Request : ""
-<br>
-Authorization : -
+Endpoint : `POST {{GoPay}}/api/auth/payment<br>
+Body Request : "email, password, jumlah"<br>
 
 Contoh payload : 
 ```json
-
+{
+    "email":"gilangganteng@gmail.com",
+    "password":"gilang123",
+    "jumlah":"50000"
+}
 ```
 
 Respon :
 ```json
 {
-
+    "message": "Payment Success!"
 }
 ```
